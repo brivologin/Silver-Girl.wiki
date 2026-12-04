@@ -1,0 +1,3 @@
+This is a work in progress. Forgive the mess.
+
+The Silver Girl series is a free, unofficial, fan fiction, made for non-profit enjoyment. Harry Potter and all related names belong to their respective owners; and I fully encourage any reader of my works to respect the legal rights of the original creators. We are here to transform, to enjoy, and to re-experience an IP that has been meaningful to much of the world.
